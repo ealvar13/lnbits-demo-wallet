@@ -17,7 +17,7 @@ A simple Python command-line interface for interacting with the LNBits Lightning
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ealvar13/lnbits-demo-wallet.git
 cd lnbits-demo-wallet
 ```
 
@@ -119,7 +119,7 @@ This demo uses the LNBits REST API. Here are the key endpoints:
 # Get wallet balance
 GET /api/v1/wallet
 
-# Create invoice (receive payment). 
+# Create invoice (receive payment).
 POST /api/v1/payments
 {
     "unit": "sat",
